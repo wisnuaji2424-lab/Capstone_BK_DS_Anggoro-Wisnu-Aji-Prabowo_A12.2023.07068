@@ -7,6 +7,9 @@ model terbaik, lalu menyimpan pipeline lengkap ke folder model/.
 Pemakaian:
     pip install -r requirements-train.txt
     python train_model.py
+
+Hasil yang diharapkan: model terbaik Random Forest hasil tuning dengan F1 0,7095
+pada data uji, sama seperti notebook.
 """
 import json
 import os
