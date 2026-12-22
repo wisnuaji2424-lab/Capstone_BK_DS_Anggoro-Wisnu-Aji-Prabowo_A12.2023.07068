@@ -1,3 +1,4 @@
+# Library untuk menjalankan notebook dan train_model.py
 scikit-learn==1.10.0
 imbalanced-learn==0.14.2
 pandas==3.0.5
