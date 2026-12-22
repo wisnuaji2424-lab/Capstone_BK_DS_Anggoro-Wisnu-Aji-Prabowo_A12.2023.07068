@@ -1,8 +1,19 @@
+# File yang tidak perlu ikut ke repositori
+
+# Cache Python
 __pycache__/
 *.py[cod]
+
+# Checkpoint Jupyter/Colab
 .ipynb_checkpoints/
+
+# Virtual environment dan variabel lingkungan
 .venv/
 venv/
 .env
+
+# File sistem
 .DS_Store
+
+# Rahasia Streamlit (jangan diunggah)
 .streamlit/secrets.toml
