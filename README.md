@@ -15,7 +15,7 @@
 
 | Luaran | Tautan |
 |---|---|
-| Aplikasi Streamlit | _(isi setelah deploy, mis. https://nama-aplikasi.streamlit.app)_ |
+| Aplikasi Streamlit | _(https://nama-aplikasi.streamlit.app)_ |
 | Notebook Google Colab | [Buka di Colab](https://colab.research.google.com/github/wisnuaji2424-lab/Capstone_BK_DS_Anggoro-Wisnu-Aji-Prabowo_A12.2023.07068/blob/main/Capstone_Prediksi_Retur.ipynb) |
 | Video Presentasi | _(isi setelah unggah ke YouTube)_ |
 
