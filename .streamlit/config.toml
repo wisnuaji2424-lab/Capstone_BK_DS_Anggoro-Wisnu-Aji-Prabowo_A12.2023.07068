@@ -1,3 +1,5 @@
+# Konfigurasi tampilan aplikasi Streamlit Prediksi Retur:
+# tema terang dengan latar abu muda dan aksen gelap, mengikuti desain dashboard.
 [theme]
 base = "light"
 primaryColor = "#1d1f1c"
