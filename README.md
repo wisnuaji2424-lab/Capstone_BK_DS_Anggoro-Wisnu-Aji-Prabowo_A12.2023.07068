@@ -36,6 +36,16 @@
 
 **Model:** Logistic Regression (konvensional), Random Forest (ensemble bagging), dan VotingClassifier Logistic Regression + KNN + Decision Tree (ensemble voting).
 
+## Fitur Aplikasi Streamlit
+
+| Menu | Isi |
+|---|---|
+| Prediksi Retur | Form satu pesanan (pelanggan, pesanan, pengiriman, kepuasan), peluang retur, tingkat risiko, faktor yang perlu diperhatikan, dan saran |
+| Random Forest | Cara kerja model, alur pipeline, dan hyperparameter hasil tuning |
+| F1-score | Kartu metrik, confusion matrix, dan perbandingan F1 9 model |
+| Data latih / Data uji | Pembagian data, distribusi kelas, efek SMOTE, dan kolom yang dibuang |
+| Faktor utama | Simulasi perubahan peluang retur untuk 4 faktor paling berpengaruh |
+
 ## Hasil
 
 F1-score kelas retur pada data uji:
