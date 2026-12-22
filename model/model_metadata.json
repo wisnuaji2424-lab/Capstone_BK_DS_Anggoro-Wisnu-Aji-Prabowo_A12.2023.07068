@@ -1,0 +1,877 @@
+{
+  "best_model": "Random Forest",
+  "best_scenario": "3. Tuning",
+  "test_metrics": {
+    "Accuracy": 0.8559,
+    "Precision": 0.7155,
+    "Recall": 0.7035,
+    "F1-score": 0.7095
+  },
+  "best_params": {
+    "smote__sampling_strategy": 1.0,
+    "model__n_estimators": 400,
+    "model__min_samples_split": 10,
+    "model__min_samples_leaf": 4,
+    "model__max_features": 0.3,
+    "model__max_depth": 12
+  },
+  "features": [
+    "product_weight_kg",
+    "account_age_months",
+    "promised_delivery_days",
+    "warehouse_processing_hours",
+    "customer_rating",
+    "delivery_attempts",
+    "survey_satisfaction_score",
+    "order_amount_hike_pct",
+    "support_contact_count",
+    "locker_distance_km",
+    "estimated_monthly_spend_usd",
+    "order_priority",
+    "package_size",
+    "order_value_band",
+    "customer_city",
+    "customer_segment",
+    "delivery_status",
+    "product_category",
+    "payment_method",
+    "shipping_method",
+    "preferred_contact_channel"
+  ],
+  "numeric_info": {
+    "product_weight_kg": {
+      "min": 0.1,
+      "max": 292.6,
+      "median": 0.95
+    },
+    "account_age_months": {
+      "min": 0.0,
+      "max": 21.0,
+      "median": 9.0
+    },
+    "promised_delivery_days": {
+      "min": 0.0,
+      "max": 15.0,
+      "median": 6.0
+    },
+    "warehouse_processing_hours": {
+      "min": 1.0,
+      "max": 48.0,
+      "median": 12.0
+    },
+    "customer_rating": {
+      "min": 1.0,
+      "max": 5.0,
+      "median": 3.0
+    },
+    "delivery_attempts": {
+      "min": 1.0,
+      "max": 3.0,
+      "median": 1.0
+    },
+    "survey_satisfaction_score": {
+      "min": 1.0,
+      "max": 10.0,
+      "median": 6.4
+    },
+    "order_amount_hike_pct": {
+      "min": 11.0,
+      "max": 30.0,
+      "median": 16.3
+    },
+    "support_contact_count": {
+      "min": 0.0,
+      "max": 10.0,
+      "median": 1.0
+    },
+    "locker_distance_km": {
+      "min": 0.32,
+      "max": 34.57,
+      "median": 3.3
+    },
+    "estimated_monthly_spend_usd": {
+      "min": 20.0,
+      "max": 737.1,
+      "median": 313.3
+    }
+  },
+  "categorical_options": {
+    "order_priority": [
+      {
+        "value": "low",
+        "label": "Low"
+      },
+      {
+        "value": "normal",
+        "label": "Normal"
+      },
+      {
+        "value": "high",
+        "label": "High"
+      },
+      {
+        "value": "urgent",
+        "label": "Urgent"
+      }
+    ],
+    "package_size": [
+      {
+        "value": "small",
+        "label": "Small"
+      },
+      {
+        "value": "medium",
+        "label": "Medium"
+      },
+      {
+        "value": "large",
+        "label": "Large"
+      },
+      {
+        "value": "oversized",
+        "label": "Oversized"
+      }
+    ],
+    "order_value_band": [
+      {
+        "value": "10-49",
+        "label": "10-49"
+      },
+      {
+        "value": "50-99",
+        "label": "50-99"
+      },
+      {
+        "value": "100-499",
+        "label": "100-499"
+      },
+      {
+        "value": "500-999",
+        "label": "500-999"
+      },
+      {
+        "value": "1000+",
+        "label": "1000+"
+      }
+    ],
+    "customer_city": [
+      {
+        "value": "abu dhabi",
+        "label": "Abu Dhabi"
+      },
+      {
+        "value": "adelaide",
+        "label": "Adelaide"
+      },
+      {
+        "value": "ahmedabad",
+        "label": "Ahmedabad"
+      },
+      {
+        "value": "amsterdam",
+        "label": "Amsterdam"
+      },
+      {
+        "value": "austin",
+        "label": "Austin"
+      },
+      {
+        "value": "bangalore",
+        "label": "Bangalore"
+      },
+      {
+        "value": "barcelona",
+        "label": "Barcelona"
+      },
+      {
+        "value": "berlin",
+        "label": "Berlin"
+      },
+      {
+        "value": "birmingham",
+        "label": "Birmingham"
+      },
+      {
+        "value": "brasilia",
+        "label": "Brasilia"
+      },
+      {
+        "value": "brisbane",
+        "label": "Brisbane"
+      },
+      {
+        "value": "bristol",
+        "label": "Bristol"
+      },
+      {
+        "value": "calgary",
+        "label": "Calgary"
+      },
+      {
+        "value": "canberra",
+        "label": "Canberra"
+      },
+      {
+        "value": "chennai",
+        "label": "Chennai"
+      },
+      {
+        "value": "chicago",
+        "label": "Chicago"
+      },
+      {
+        "value": "cologne",
+        "label": "Cologne"
+      },
+      {
+        "value": "dallas",
+        "label": "Dallas"
+      },
+      {
+        "value": "delhi",
+        "label": "Delhi"
+      },
+      {
+        "value": "dubai",
+        "label": "Dubai"
+      },
+      {
+        "value": "dusseldorf",
+        "label": "Dusseldorf"
+      },
+      {
+        "value": "edmonton",
+        "label": "Edmonton"
+      },
+      {
+        "value": "faisalabad",
+        "label": "Faisalabad"
+      },
+      {
+        "value": "frankfurt",
+        "label": "Frankfurt"
+      },
+      {
+        "value": "fukuoka",
+        "label": "Fukuoka"
+      },
+      {
+        "value": "glasgow",
+        "label": "Glasgow"
+      },
+      {
+        "value": "gold coast",
+        "label": "Gold Coast"
+      },
+      {
+        "value": "guadalajara",
+        "label": "Guadalajara"
+      },
+      {
+        "value": "hamburg",
+        "label": "Hamburg"
+      },
+      {
+        "value": "hobart",
+        "label": "Hobart"
+      },
+      {
+        "value": "houston",
+        "label": "Houston"
+      },
+      {
+        "value": "hyderabad",
+        "label": "Hyderabad"
+      },
+      {
+        "value": "islamabad",
+        "label": "Islamabad"
+      },
+      {
+        "value": "jeddah",
+        "label": "Jeddah"
+      },
+      {
+        "value": "karachi",
+        "label": "Karachi"
+      },
+      {
+        "value": "kobe",
+        "label": "Kobe"
+      },
+      {
+        "value": "kolkata",
+        "label": "Kolkata"
+      },
+      {
+        "value": "kyoto",
+        "label": "Kyoto"
+      },
+      {
+        "value": "lahore",
+        "label": "Lahore"
+      },
+      {
+        "value": "leeds",
+        "label": "Leeds"
+      },
+      {
+        "value": "leipzig",
+        "label": "Leipzig"
+      },
+      {
+        "value": "liverpool",
+        "label": "Liverpool"
+      },
+      {
+        "value": "london",
+        "label": "London"
+      },
+      {
+        "value": "los angeles",
+        "label": "Los Angeles"
+      },
+      {
+        "value": "lyon",
+        "label": "Lyon"
+      },
+      {
+        "value": "madrid",
+        "label": "Madrid"
+      },
+      {
+        "value": "manchester",
+        "label": "Manchester"
+      },
+      {
+        "value": "marseille",
+        "label": "Marseille"
+      },
+      {
+        "value": "mecca",
+        "label": "Mecca"
+      },
+      {
+        "value": "medina",
+        "label": "Medina"
+      },
+      {
+        "value": "melbourne",
+        "label": "Melbourne"
+      },
+      {
+        "value": "mexico city",
+        "label": "Mexico City"
+      },
+      {
+        "value": "milan",
+        "label": "Milan"
+      },
+      {
+        "value": "monterrey",
+        "label": "Monterrey"
+      },
+      {
+        "value": "montpellier",
+        "label": "Montpellier"
+      },
+      {
+        "value": "montreal",
+        "label": "Montreal"
+      },
+      {
+        "value": "mumbai",
+        "label": "Mumbai"
+      },
+      {
+        "value": "munich",
+        "label": "Munich"
+      },
+      {
+        "value": "nagoya",
+        "label": "Nagoya"
+      },
+      {
+        "value": "nantes",
+        "label": "Nantes"
+      },
+      {
+        "value": "naples",
+        "label": "Naples"
+      },
+      {
+        "value": "new york",
+        "label": "New York"
+      },
+      {
+        "value": "nice",
+        "label": "Nice"
+      },
+      {
+        "value": "osaka",
+        "label": "Osaka"
+      },
+      {
+        "value": "ottawa",
+        "label": "Ottawa"
+      },
+      {
+        "value": "paris",
+        "label": "Paris"
+      },
+      {
+        "value": "perth",
+        "label": "Perth"
+      },
+      {
+        "value": "philadelphia",
+        "label": "Philadelphia"
+      },
+      {
+        "value": "phoenix",
+        "label": "Phoenix"
+      },
+      {
+        "value": "puebla",
+        "label": "Puebla"
+      },
+      {
+        "value": "pune",
+        "label": "Pune"
+      },
+      {
+        "value": "quebec city",
+        "label": "Quebec City"
+      },
+      {
+        "value": "rawalpindi",
+        "label": "Rawalpindi"
+      },
+      {
+        "value": "rio de janeiro",
+        "label": "Rio de Janeiro"
+      },
+      {
+        "value": "riyadh",
+        "label": "Riyadh"
+      },
+      {
+        "value": "rome",
+        "label": "Rome"
+      },
+      {
+        "value": "rotterdam",
+        "label": "Rotterdam"
+      },
+      {
+        "value": "salvador",
+        "label": "Salvador"
+      },
+      {
+        "value": "san antonio",
+        "label": "San Antonio"
+      },
+      {
+        "value": "san diego",
+        "label": "San Diego"
+      },
+      {
+        "value": "sao paulo",
+        "label": "Sao Paulo"
+      },
+      {
+        "value": "sapporo",
+        "label": "Sapporo"
+      },
+      {
+        "value": "seville",
+        "label": "Seville"
+      },
+      {
+        "value": "sharjah",
+        "label": "Sharjah"
+      },
+      {
+        "value": "sheffield",
+        "label": "Sheffield"
+      },
+      {
+        "value": "singapore",
+        "label": "Singapore"
+      },
+      {
+        "value": "strasbourg",
+        "label": "Strasbourg"
+      },
+      {
+        "value": "stuttgart",
+        "label": "Stuttgart"
+      },
+      {
+        "value": "sydney",
+        "label": "Sydney"
+      },
+      {
+        "value": "the hague",
+        "label": "The Hague"
+      },
+      {
+        "value": "tokyo",
+        "label": "Tokyo"
+      },
+      {
+        "value": "toronto",
+        "label": "Toronto"
+      },
+      {
+        "value": "toulouse",
+        "label": "Toulouse"
+      },
+      {
+        "value": "turin",
+        "label": "Turin"
+      },
+      {
+        "value": "utrecht",
+        "label": "Utrecht"
+      },
+      {
+        "value": "valencia",
+        "label": "Valencia"
+      },
+      {
+        "value": "vancouver",
+        "label": "Vancouver"
+      },
+      {
+        "value": "winnipeg",
+        "label": "Winnipeg"
+      },
+      {
+        "value": "yokohama",
+        "label": "Yokohama"
+      }
+    ],
+    "customer_segment": [
+      {
+        "value": "consumer",
+        "label": "Consumer"
+      },
+      {
+        "value": "enterprise",
+        "label": "Enterprise"
+      },
+      {
+        "value": "premium",
+        "label": "Premium"
+      },
+      {
+        "value": "small business",
+        "label": "Small Business"
+      }
+    ],
+    "delivery_status": [
+      {
+        "value": "delayed",
+        "label": "Delayed"
+      },
+      {
+        "value": "delivered",
+        "label": "Delivered"
+      },
+      {
+        "value": "failed delivery",
+        "label": "Failed Delivery"
+      },
+      {
+        "value": "in transit",
+        "label": "In Transit"
+      }
+    ],
+    "product_category": [
+      {
+        "value": "automotive",
+        "label": "Automotive"
+      },
+      {
+        "value": "beauty",
+        "label": "Beauty"
+      },
+      {
+        "value": "books",
+        "label": "Books"
+      },
+      {
+        "value": "electronics",
+        "label": "Electronics"
+      },
+      {
+        "value": "fashion",
+        "label": "Fashion"
+      },
+      {
+        "value": "grocery",
+        "label": "Grocery"
+      },
+      {
+        "value": "health & personal care",
+        "label": "Health & Personal Care"
+      },
+      {
+        "value": "home & kitchen",
+        "label": "Home & Kitchen"
+      },
+      {
+        "value": "office supplies",
+        "label": "Office Supplies"
+      },
+      {
+        "value": "pet supplies",
+        "label": "Pet Supplies"
+      },
+      {
+        "value": "sports & fitness",
+        "label": "Sports & Fitness"
+      },
+      {
+        "value": "toys",
+        "label": "Toys"
+      }
+    ],
+    "payment_method": [
+      {
+        "value": "bank transfer",
+        "label": "Bank Transfer"
+      },
+      {
+        "value": "cash on delivery",
+        "label": "Cash on Delivery"
+      },
+      {
+        "value": "credit card",
+        "label": "Credit Card"
+      },
+      {
+        "value": "debit card",
+        "label": "Debit Card"
+      },
+      {
+        "value": "digital wallet",
+        "label": "Digital Wallet"
+      },
+      {
+        "value": "paypal",
+        "label": "PayPal"
+      }
+    ],
+    "shipping_method": [
+      {
+        "value": "economy",
+        "label": "Economy"
+      },
+      {
+        "value": "express",
+        "label": "Express"
+      },
+      {
+        "value": "international",
+        "label": "International"
+      },
+      {
+        "value": "same day",
+        "label": "Same Day"
+      },
+      {
+        "value": "standard",
+        "label": "Standard"
+      }
+    ],
+    "preferred_contact_channel": [
+      {
+        "value": "app push",
+        "label": "App Push"
+      },
+      {
+        "value": "email",
+        "label": "Email"
+      },
+      {
+        "value": "phone",
+        "label": "Phone"
+      },
+      {
+        "value": "sms",
+        "label": "SMS"
+      }
+    ]
+  },
+  "permutation_importance": [
+    [
+      "support_contact_count",
+      0.30726
+    ],
+    [
+      "order_amount_hike_pct",
+      0.0914
+    ],
+    [
+      "survey_satisfaction_score",
+      0.09097
+    ],
+    [
+      "customer_rating",
+      0.02897
+    ],
+    [
+      "estimated_monthly_spend_usd",
+      0.00334
+    ],
+    [
+      "account_age_months",
+      0.00303
+    ],
+    [
+      "product_category",
+      0.00211
+    ],
+    [
+      "customer_segment",
+      0.00058
+    ],
+    [
+      "payment_method",
+      0.00047
+    ],
+    [
+      "promised_delivery_days",
+      0.00046
+    ],
+    [
+      "customer_city",
+      0.00034
+    ],
+    [
+      "delivery_attempts",
+      0.0003
+    ],
+    [
+      "delivery_status",
+      0.00024
+    ],
+    [
+      "locker_distance_km",
+      7e-05
+    ],
+    [
+      "warehouse_processing_hours",
+      -0.00014
+    ],
+    [
+      "order_value_band",
+      -0.0003
+    ],
+    [
+      "shipping_method",
+      -0.00102
+    ],
+    [
+      "order_priority",
+      -0.00165
+    ],
+    [
+      "package_size",
+      -0.00185
+    ],
+    [
+      "preferred_contact_channel",
+      -0.00249
+    ],
+    [
+      "product_weight_kg",
+      -0.00261
+    ]
+  ],
+  "comparison": [
+    {
+      "Skenario": "1. Direct",
+      "Model": "Logistic Regression",
+      "Accuracy": 0.918,
+      "Precision": 0.9031,
+      "Recall": 0.7528,
+      "F1-score": 0.8211
+    },
+    {
+      "Skenario": "1. Direct",
+      "Model": "Random Forest",
+      "Accuracy": 0.9636,
+      "Precision": 0.9619,
+      "Recall": 0.8896,
+      "F1-score": 0.9244
+    },
+    {
+      "Skenario": "1. Direct",
+      "Model": "Voting (LR+KNN+DT)",
+      "Accuracy": 0.8976,
+      "Precision": 0.9435,
+      "Recall": 0.628,
+      "F1-score": 0.7541
+    },
+    {
+      "Skenario": "2. Preprocessing",
+      "Model": "Logistic Regression",
+      "Accuracy": 0.821,
+      "Precision": 0.609,
+      "Recall": 0.7933,
+      "F1-score": 0.689
+    },
+    {
+      "Skenario": "2. Preprocessing",
+      "Model": "Random Forest",
+      "Accuracy": 0.8593,
+      "Precision": 0.7812,
+      "Recall": 0.6075,
+      "F1-score": 0.6835
+    },
+    {
+      "Skenario": "2. Preprocessing",
+      "Model": "Voting (LR+KNN+DT)",
+      "Accuracy": 0.8132,
+      "Precision": 0.5974,
+      "Recall": 0.7745,
+      "F1-score": 0.6745
+    },
+    {
+      "Skenario": "3. Tuning",
+      "Model": "Logistic Regression",
+      "Accuracy": 0.8387,
+      "Precision": 0.6545,
+      "Recall": 0.7516,
+      "F1-score": 0.6997
+    },
+    {
+      "Skenario": "3. Tuning",
+      "Model": "Random Forest",
+      "Accuracy": 0.8559,
+      "Precision": 0.7155,
+      "Recall": 0.7035,
+      "F1-score": 0.7095
+    },
+    {
+      "Skenario": "3. Tuning",
+      "Model": "Voting (LR+KNN+DT)",
+      "Accuracy": 0.8325,
+      "Precision": 0.6426,
+      "Recall": 0.7432,
+      "F1-score": 0.6893
+    }
+  ],
+  "n_train": 15326,
+  "n_test": 3832,
+  "versions": {
+    "scikit-learn": "1.10.0",
+    "imbalanced-learn": "0.14.2",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3",
+    "joblib": "1.6.0"
+  }
+}
