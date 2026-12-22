@@ -2,6 +2,15 @@
 
 Capstone Project Bimbingan Karir Data Science
 Anggoro Wisnu Aji Prabowo (A12.2023.07068), Sistem Informasi UDINUS
+
+Halaman (menu sidebar):
+- Prediksi Retur : form satu pesanan, peluang retur, tingkat risiko, faktor, dan saran
+- Random Forest  : cara kerja model, alur pipeline, hyperparameter hasil tuning
+- F1-score       : metrik, confusion matrix, dan perbandingan 9 model
+- Data latih/uji : pembagian data, distribusi kelas, efek SMOTE
+- Faktor utama   : simulasi peluang retur untuk 4 faktor paling berpengaruh
+
+Jalankan lokal: streamlit run app.py
 """
 import json
 import os
