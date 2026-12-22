@@ -2,6 +2,12 @@
 
 Berisi transformer yang dipakai di dalam Pipeline scikit-learn sehingga ikut
 tersimpan bersama model (.joblib) dan dapat dipakai ulang di aplikasi Streamlit.
+
+- DataCleaner : aturan tetap (tidak belajar dari data) untuk merapikan kategori,
+                mengubah placeholder dan nilai tidak wajar menjadi NaN, memperbaiki
+                format ("Oct-49", "5 months", "<1", ">20"), dan membuang kolom
+                ID, leakage (return_reason), serta kolom yang tidak relevan.
+- IQRCapper   : capping outlier dengan batas IQR yang dipelajari dari data latih.
 """
 import re
 
