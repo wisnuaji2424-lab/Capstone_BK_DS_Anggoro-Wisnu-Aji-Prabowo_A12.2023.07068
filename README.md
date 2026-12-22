@@ -10,10 +10,13 @@
 
 ## Luaran Proyek
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/wisnuaji2424-lab/Capstone_BK_DS_Anggoro-Wisnu-Aji-Prabowo_A12.2023.07068/blob/main/Capstone_Prediksi_Retur.ipynb)
+
+
 | Luaran | Tautan |
 |---|---|
 | Aplikasi Streamlit | _(isi setelah deploy, mis. https://nama-aplikasi.streamlit.app)_ |
-| Notebook Google Colab | [Buka di Colab](https://colab.research.google.com/github/USERNAME_GITHUB/NAMA_REPO/blob/main/Capstone_Prediksi_Retur.ipynb) _(ganti USERNAME_GITHUB dan NAMA_REPO)_ |
+| Notebook Google Colab | [Buka di Colab](https://colab.research.google.com/github/wisnuaji2424-lab/Capstone_BK_DS_Anggoro-Wisnu-Aji-Prabowo_A12.2023.07068/blob/main/Capstone_Prediksi_Retur.ipynb) |
 | Video Presentasi | _(isi setelah unggah ke YouTube)_ |
 
 ## Dataset
@@ -68,7 +71,7 @@ F1-score kelas retur pada data uji:
 
 ## Cara Menjalankan
 
-**Notebook (Google Colab):** isi `GITHUB_USER` dan `GITHUB_REPO` di sel 0.1 notebook, buka tautan Colab di atas, lalu Runtime → Run all. Dataset dibaca dari folder `data/` repositori ini; jika gagal, notebook mencoba Kaggle atau meminta Anda mengunggah file CSV.
+**Notebook (Google Colab):** buka tautan Colab di atas, lalu Runtime → Run all. Dataset dibaca langsung dari folder `data/` repositori ini; jika gagal, notebook mencoba Kaggle atau meminta Anda mengunggah file CSV.
 
 **Script pelatihan:**
 ```bash
