@@ -1,3 +1,5 @@
+# Library untuk aplikasi Streamlit (dipasang otomatis oleh Streamlit Cloud).
+# Versi scikit-learn dan imbalanced-learn harus sama dengan saat model disimpan.
 streamlit>=1.50
 scikit-learn==1.10.0
 imbalanced-learn==0.14.2
